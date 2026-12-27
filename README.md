@@ -3,9 +3,11 @@
 
 ![5 problems solved, current streak 1 day, longest streak 1 day](assets/progress.svg)
 
+[All solutions](#solutions) · [Browse by topic](#browse-by-topic)
+
 **Latest solution** · [Add Two Numbers](./0002-add-two-numbers/) · [Python](./0002-add-two-numbers/0002-add-two-numbers.py)
 
-**Difficulty**  Easy **3** · Medium **2** · Hard **0**
+**Difficulty**  🟢 Easy **3** · 🟡 Medium **2** · 🔴 Hard **0**
 
 **Languages**  Python **5**
 
@@ -18,6 +20,22 @@
 | 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) | 19 Dec 2026 |
 | 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/) | Medium | [Python](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) | 13 Dec 2026 |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | Easy | [Python](./0020-valid-parentheses/0020-valid-parentheses.py) | 13 Dec 2026 |
+
+## Browse by topic
+
+**9 topics** across **5 problems**. A problem can appear under several topics.
+
+| Topic | Solved | Problems |
+| --- | ---: | --- |
+| **Linked List** | 3 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟡 [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/ "#19 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
+| **Recursion** | 2 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
+| **Array** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
+| **Bracket Sequences** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
+| **Hash Table** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
+| **Math** | 1 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") |
+| **Stack** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
+| **String** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
+| **Two Pointers** | 1 | 🟡 [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/ "#19 · Medium") |
 
 <details>
 <summary>How the streak and totals work</summary>
@@ -32,6 +50,9 @@ The grid ends in the week of the latest solution change. Each square counts dist
 
 </details>
 <!-- progress:end -->
+
+<details>
+<summary>LeetHub topic data</summary>
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
@@ -75,3 +96,5 @@ The grid ends in the week of the latest solution change. Each square counts dist
 | ------- |
 | [0002-add-two-numbers](https://github.com/rajchavan00/LeetCode/tree/main/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
+
+</details>

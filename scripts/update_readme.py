@@ -15,6 +15,9 @@ ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- progress:start -->"
 END = "<!-- progress:end -->"
 TOPICS = "<!---LeetCode Topics Start-->"
+TOPICS_END = "<!---LeetCode Topics End-->"
+TOPICS_SUMMARY = "<summary>LeetHub topic data</summary>"
+MARKERS = {"Easy": "🟢", "Medium": "🟡", "Hard": "🔴", "Unrated": "⚪"}
 LANGUAGES = {
     "py": "Python",
     "py3": "Python",
@@ -200,7 +203,52 @@ def card(rows, days, today):
     return "\n".join(shape + ["</g></svg>", ""])
 
 
-def render(rows, days, today):
+def read_topics(source, rows):
+    """Join LeetHub tags to tracked problems, counting each ID once per topic."""
+    block, end, _ = source.partition(TOPICS)[2].partition(TOPICS_END)
+    groups = defaultdict(set)
+    if not end:
+        return groups
+    topic = ""
+    for line in block.splitlines():
+        line = line.strip()
+        if line.startswith("## "):
+            topic = line[3:].strip().replace("|", "&#124;")
+        elif topic:
+            for value in re.findall(r"\[(\d+)[. _-][^\]]*\]\(", line):
+                number = int(value)
+                if number in rows:
+                    groups[topic].add(number)
+    return groups
+
+
+def topic_table(groups, rows):
+    if not groups:
+        return []
+    tagged = set().union(*groups.values())
+    lines = [
+        "",
+        "## Browse by topic",
+        "",
+        f"**{quantity(len(groups), 'topic')}** across **{quantity(len(tagged), 'problem')}**. A problem can appear under several topics.",
+        "",
+        "| Topic | Solved | Problems |",
+        "| --- | ---: | --- |",
+    ]
+    for topic in sorted(groups, key=lambda name: (-len(groups[name]), name.casefold())):
+        links = []
+        for number in sorted(groups[topic]):
+            row = rows[number]
+            level = row["level"]
+            links.append(
+                f'{MARKERS[level]} [{row["title"]}](./{quote(row["parent"])}/ "#{number} · {level}")'
+            )
+        lines.append(f"| **{topic}** | {len(links)} | {' · '.join(links)} |")
+    return lines
+
+
+def render(rows, days, today, source=""):
+    groups = read_topics(source, rows)
     current, best = streaks(days, today)
     levels = Counter(r["level"] for r in rows.values())
     languages = Counter(
@@ -219,6 +267,11 @@ def render(rows, days, today):
 
     alt = f"{quantity(len(rows), 'problem')} solved, current streak {quantity(current, 'day')}, longest streak {quantity(best, 'day')}"
     lines = [START, "# Raj Chavan · LeetCode", "", f"![{alt}](assets/progress.svg)", ""]
+    if groups:
+        lines += [
+            "[All solutions](#solutions) · [Browse by topic](#browse-by-topic)",
+            "",
+        ]
     if order:
         newest = rows[order[0]]
         lines += [
@@ -228,8 +281,8 @@ def render(rows, days, today):
     lines += [
         "**Difficulty**  "
         + " · ".join(
-            f"{k} **{levels[k]}**"
-            for k in ("Easy", "Medium", "Hard", "Unrated")
+            f"{marker} {k} **{levels[k]}**"
+            for k, marker in MARKERS.items()
             if k != "Unrated" or levels[k]
         ),
         "",
@@ -247,6 +300,7 @@ def render(rows, days, today):
         lines.append(
             f'| {n} | [{row["title"]}](./{quote(row["parent"])}/) | {row["level"]} | {links(row)} | {date} |'
         )
+    lines += topic_table(groups, rows)
     lines += [
         "",
         "<details>",
@@ -272,18 +326,23 @@ def main():
     rows = problems(latest)
     path = ROOT / "README.md"
     old = path.read_text(encoding="utf-8") if path.exists() else ""
-    progress = render(rows, days, today)
+    progress = render(rows, days, today, old)
     if START in old and END in old:
         text = old.split(START, 1)[0] + progress + old.split(END, 1)[1]
     else:
         text = progress + "\n\n" + re.sub(r"^# LeetCode\s*", "", old)
-    if TOPICS in text:
-        prefix, topics = text.split(TOPICS, 1)
+    prefix, start, rest = text.partition(TOPICS)
+    topics, end, suffix = rest.partition(TOPICS_END)
+    if start and end:
         topics = topics.replace(
             "https://github.com/rajchavan00/LeetCode/tree/master/",
             "https://github.com/rajchavan00/LeetCode/tree/main/",
         )
-        text = prefix + TOPICS + topics
+        # Keep the original markers on separate lines for future LeetHub writes.
+        block = start + topics + end
+        if not prefix.rstrip().endswith(TOPICS_SUMMARY):
+            block = f"<details>\n{TOPICS_SUMMARY}\n\n{block}\n\n</details>"
+        text = prefix + block + suffix
     path.write_text(text.rstrip() + "\n", encoding="utf-8")
     (ROOT / "assets").mkdir(exist_ok=True)
     (ROOT / "assets/progress.svg").write_text(card(rows, days, today), encoding="utf-8")
