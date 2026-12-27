@@ -1,15 +1,15 @@
 <!-- progress:start -->
 # Raj Chavan · LeetCode
 
-![5 problems solved, current streak 1 day, longest streak 1 day](assets/progress.svg)
+![6 problems solved, current streak 1 day, longest streak 1 day](assets/progress.svg)
 
 [All solutions](#solutions) · [Browse by topic](#browse-by-topic)
 
-**Latest solution** · [Add Two Numbers](./0002-add-two-numbers/) · [Python](./0002-add-two-numbers/0002-add-two-numbers.py)
+**Latest solution** · [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/) · [Python](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py)
 
-**Difficulty**  🟢 Easy **3** · 🟡 Medium **2** · 🔴 Hard **0**
+**Difficulty**  🟢 Easy **3** · 🟡 Medium **3** · 🔴 Hard **0**
 
-**Languages**  Python **5**
+**Languages**  Python **6**
 
 ## Solutions
 
@@ -17,7 +17,7 @@
 | ---: | --- | --- | --- |
 | 1 | [Two Sum](./0001-two-sum/) | Easy | [Python](./0001-two-sum/0001-two-sum.py) |
 | 2 | [Add Two Numbers](./0002-add-two-numbers/) | Medium | [Python](./0002-add-two-numbers/0002-add-two-numbers.py) |
-
+| 3 | [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/) | Medium | [Python](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) |
 | 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/) | Medium | [Python](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | Easy | [Python](./0020-valid-parentheses/0020-valid-parentheses.py) |
 | 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) |
