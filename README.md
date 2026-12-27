@@ -100,3 +100,21 @@ The grid ends in the week of the latest solution change. Each square counts dist
 <!---LeetCode Topics End-->
 
 </details>
+## About this repository
+
+A structured collection of LeetCode solutions with short explanations, complexity analysis and topic-based navigation. The goal is to make each solution easy to review and reuse during interview preparation.
+
+## How to use it
+
+1. Start with the problem link in the Solutions table.
+2. Read the problem README for the approach, invariant, complexity and edge cases.
+3. Open the implementation and trace it against the worked example.
+4. Try the problem independently before comparing with the solution.
+
+## Solution standard
+
+Each solution should be correct, readable and focused. New entries should include the algorithm, why it works, time and space complexity, edge cases and a small example. The progress card and topic index are refreshed automatically by GitHub Actions.
+
+## Contributing
+
+Small improvements are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the expected format.
