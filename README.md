@@ -29,15 +29,15 @@
 | Topic | Solved | Problems |
 | --- | ---: | --- |
 | **Linked List** | 3 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟡 [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/ "#19 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
+| **Hash Table** | 2 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") · 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 | **Recursion** | 2 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
+| **String** | 2 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") · 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **Array** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
 | **Bracket Sequences** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
-| **Hash Table** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
 | **Math** | 1 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") |
+| **Sliding Window** | 1 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 | **Stack** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
-| **String** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **Two Pointers** | 1 | 🟡 [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/ "#19 · Medium") |
-| **Untagged** | 1 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 
 <details>
 <summary>How the streak and totals work</summary>
