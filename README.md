@@ -58,4 +58,12 @@ The grid ends in the week of the latest solution change. Each square counts dist
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/rajchavan00/LeetCode/tree/main/0021-merge-two-sorted-lists) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
