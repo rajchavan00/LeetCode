@@ -13,8 +13,8 @@
 
 ## Solutions
 
-| # | Problem | Difficulty | Code | Last update (IST) |
-| ---: | --- | --- | --- | --- |
+| # | Problem | Difficulty | Code |
+| ---: | --- | --- | --- |
 | 1 | [Two Sum](./0001-two-sum/) | Easy | [Python](./0001-two-sum/0001-two-sum.py) | 27 Dec 2026 |
 | 2 | [Add Two Numbers](./0002-add-two-numbers/) | Medium | [Python](./0002-add-two-numbers/0002-add-two-numbers.py) | 27 Dec 2026 |
 | 3 | [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/) | Medium | [Python](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) | 27 Dec 2026 |
