@@ -1,15 +1,15 @@
 <!-- progress:start -->
 # Raj Chavan · LeetCode
 
-![5 problems solved, current streak 1 day, longest streak 1 day](assets/progress.svg)
+![6 problems solved, current streak 1 day, longest streak 1 day](assets/progress.svg)
 
 [All solutions](#solutions) · [Browse by topic](#browse-by-topic)
 
-**Latest solution** · [Add Two Numbers](./0002-add-two-numbers/) · [Python](./0002-add-two-numbers/0002-add-two-numbers.py)
+**Latest solution** · [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/) · [Python](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py)
 
-**Difficulty**  🟢 Easy **3** · 🟡 Medium **2** · 🔴 Hard **0**
+**Difficulty**  🟢 Easy **3** · 🟡 Medium **3** · 🔴 Hard **0**
 
-**Languages**  Python **5**
+**Languages**  Python **6**
 
 ## Solutions
 
@@ -17,24 +17,26 @@
 | ---: | --- | --- | --- | --- |
 | 1 | [Two Sum](./0001-two-sum/) | Easy | [Python](./0001-two-sum/0001-two-sum.py) | 27 Dec 2026 |
 | 2 | [Add Two Numbers](./0002-add-two-numbers/) | Medium | [Python](./0002-add-two-numbers/0002-add-two-numbers.py) | 27 Dec 2026 |
+| 3 | [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/) | Medium | [Python](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) | 27 Dec 2026 |
 | 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/) | Medium | [Python](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) | 13 Dec 2026 |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | Easy | [Python](./0020-valid-parentheses/0020-valid-parentheses.py) | 13 Dec 2026 |
 | 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) | 19 Dec 2026 |
 
 ## Browse by topic
 
-**9 topics** across **5 problems**. A problem can appear under several topics.
+**10 topics** across **6 problems**. A problem can appear under several topics.
 
 | Topic | Solved | Problems |
 | --- | ---: | --- |
 | **Linked List** | 3 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟡 [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/ "#19 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
+| **Hash Table** | 2 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") · 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 | **Recursion** | 2 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
+| **String** | 2 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") · 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **Array** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
 | **Bracket Sequences** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
-| **Hash Table** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
 | **Math** | 1 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") |
+| **Sliding Window** | 1 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 | **Stack** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
-| **String** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **Two Pointers** | 1 | 🟡 [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/ "#19 · Medium") |
 
 <details>
@@ -59,7 +61,7 @@ The grid ends in the week of the latest solution change. Each square counts dist
 ## String
 |  |
 | ------- |
-| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/main/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/rajchavan00/LeetCode/tree/main/0020-valid-parentheses) |
 ## Stack
 |  |
@@ -92,7 +94,7 @@ The grid ends in the week of the latest solution change. Each square counts dist
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/main/0001-two-sum) |
-| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/main/0003-longest-substring-without-repeating-characters) |
 ## Math
 |  |
 | ------- |
@@ -100,7 +102,7 @@ The grid ends in the week of the latest solution change. Each square counts dist
 ## Sliding Window
 |  |
 | ------- |
-| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/main/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
 
 </details>
