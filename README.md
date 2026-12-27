@@ -49,6 +49,7 @@ The grid ends in the week of the latest solution change. Each square counts dist
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rajchavan00/LeetCode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rajchavan00/LeetCode/tree/main/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/rajchavan00/LeetCode/tree/main/0021-merge-two-sorted-lists) |
 ## Two Pointers
@@ -58,6 +59,7 @@ The grid ends in the week of the latest solution change. Each square counts dist
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rajchavan00/LeetCode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/rajchavan00/LeetCode/tree/main/0021-merge-two-sorted-lists) |
 ## Array
 |  |
@@ -67,4 +69,8 @@ The grid ends in the week of the latest solution change. Each square counts dist
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/main/0001-two-sum) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/rajchavan00/LeetCode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
