@@ -15,11 +15,11 @@
 
 | # | Problem | Difficulty | Code | Last update (IST) |
 | ---: | --- | --- | --- | --- |
-| 2 | [Add Two Numbers](./0002-add-two-numbers/) | Medium | [Python](./0002-add-two-numbers/0002-add-two-numbers.py) | 27 Dec 2026 |
 | 1 | [Two Sum](./0001-two-sum/) | Easy | [Python](./0001-two-sum/0001-two-sum.py) | 27 Dec 2026 |
-| 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) | 19 Dec 2026 |
+| 2 | [Add Two Numbers](./0002-add-two-numbers/) | Medium | [Python](./0002-add-two-numbers/0002-add-two-numbers.py) | 27 Dec 2026 |
 | 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/) | Medium | [Python](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) | 13 Dec 2026 |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | Easy | [Python](./0020-valid-parentheses/0020-valid-parentheses.py) | 13 Dec 2026 |
+| 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) | 19 Dec 2026 |
 
 ## Browse by topic
 

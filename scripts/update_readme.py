@@ -294,7 +294,7 @@ def render(rows, days, today, source=""):
         "| # | Problem | Difficulty | Code | Last update (IST) |",
         "| ---: | --- | --- | --- | --- |",
     ]
-    for n in order:
+    for n in sorted(rows):
         row = rows[n]
         date = row["stamp"].strftime("%d %b %Y") if row["stamp"] else "—"
         lines.append(
