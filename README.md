@@ -1,29 +1,61 @@
-# LeetCode
+<!-- progress:start -->
+# Raj Chavan · LeetCode
+
+![3 problems solved, current streak 0 days, longest streak 1 day](assets/progress.svg)
+
+**Latest solution** · [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) · [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py)
+
+**Difficulty**  Easy **2** · Medium **1** · Hard **0**
+
+**Languages**  Python **3**
+
+## Solutions
+
+| # | Problem | Difficulty | Code | Last update (IST) |
+| ---: | --- | --- | --- | --- |
+| 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) | 19 Dec 2026 |
+| 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/) | Medium | [Python](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) | 13 Dec 2026 |
+| 20 | [Valid Parentheses](./0020-valid-parentheses/) | Easy | [Python](./0020-valid-parentheses/0020-valid-parentheses.py) | 13 Dec 2026 |
+
+<details>
+<summary>How the streak and totals work</summary>
+
+Each numbered problem counts once. A problem solved in two languages counts once under each language. Click a language to open the code.
+
+The streak counts consecutive days in India time with a Git commit adding or editing solution code. A streak through yesterday stays active while today is still open. Commits that only update documentation or statistics do not count.
+
+The grid ends in the week of the latest solution change. Each square counts distinct problems touched that day. The streak measures activity recorded in this repository.
+
+[View the updater](.github/workflows/progress.yml) · [Check recent runs](https://github.com/rajchavan00/LeetCode/actions/workflows/progress.yml)
+
+</details>
+<!-- progress:end -->
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## String
 |  |
 | ------- |
-| [0020-valid-parentheses](https://github.com/rajchavan00/LeetCode/tree/master/0020-valid-parentheses) |
+| [0020-valid-parentheses](https://github.com/rajchavan00/LeetCode/tree/main/0020-valid-parentheses) |
 ## Stack
 |  |
 | ------- |
-| [0020-valid-parentheses](https://github.com/rajchavan00/LeetCode/tree/master/0020-valid-parentheses) |
+| [0020-valid-parentheses](https://github.com/rajchavan00/LeetCode/tree/main/0020-valid-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
-| [0020-valid-parentheses](https://github.com/rajchavan00/LeetCode/tree/master/0020-valid-parentheses) |
+| [0020-valid-parentheses](https://github.com/rajchavan00/LeetCode/tree/main/0020-valid-parentheses) |
 ## Linked List
 |  |
 | ------- |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/rajchavan00/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
-| [0021-merge-two-sorted-lists](https://github.com/rajchavan00/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/rajchavan00/LeetCode/tree/main/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/rajchavan00/LeetCode/tree/main/0021-merge-two-sorted-lists) |
 ## Two Pointers
 |  |
 | ------- |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/rajchavan00/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/rajchavan00/LeetCode/tree/main/0019-remove-nth-node-from-end-of-list) |
 ## Recursion
 |  |
 | ------- |
-| [0021-merge-two-sorted-lists](https://github.com/rajchavan00/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0021-merge-two-sorted-lists](https://github.com/rajchavan00/LeetCode/tree/main/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
