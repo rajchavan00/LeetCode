@@ -2,7 +2,7 @@
 <rect width="1000" height="280" rx="20" fill="#10283c"/>
 <g font-family="system-ui, sans-serif" fill="#f7fbff">
 <text x="36" y="46" fill="#91ebd7" font-size="20" font-weight="700">LEETCODE  /  PRACTICE LOG</text>
-<text x="36" y="145" fill="#ffffff" font-size="66" font-weight="700">4</text>
+<text x="36" y="145" fill="#ffffff" font-size="66" font-weight="700">5</text>
 <text x="36" y="184" fill="#b9cfdd" font-size="20" font-weight="500">Solved</text>
 <text x="221" y="145" fill="#8cf2d4" font-size="66" font-weight="700">1</text>
 <text x="221" y="184" fill="#b9cfdd" font-size="20" font-weight="500">Streak · days</text>
@@ -93,7 +93,7 @@
 <rect x="927" y="127" width="18" height="17" rx="4" fill="#284257"><title>2026-12-24 · 0 problems</title></rect>
 <rect x="927" y="149" width="18" height="17" rx="4" fill="#284257"><title>2026-12-25 · 0 problems</title></rect>
 <rect x="927" y="171" width="18" height="17" rx="4" fill="#284257"><title>2026-12-26 · 0 problems</title></rect>
-<rect x="927" y="193" width="18" height="17" rx="4" fill="#70e4c0"><title>2026-12-27 · 1 problem</title></rect>
+<rect x="927" y="193" width="18" height="17" rx="4" fill="#ffc57f"><title>2026-12-27 · 2 problems</title></rect>
 <text x="626" y="75" fill="#b9cfdd" font-size="14" font-weight="500">M</text>
 <text x="626" y="119" fill="#b9cfdd" font-size="14" font-weight="500">W</text>
 <text x="626" y="163" fill="#b9cfdd" font-size="14" font-weight="500">F</text>
