@@ -1,18 +1,19 @@
 <!-- progress:start -->
 # Raj Chavan · LeetCode
 
-![3 problems solved, current streak 0 days, longest streak 1 day](assets/progress.svg)
+![4 problems solved, current streak 1 day, longest streak 1 day](assets/progress.svg)
 
-**Latest solution** · [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) · [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py)
+**Latest solution** · [Two Sum](./0001-two-sum/) · [Python](./0001-two-sum/0001-two-sum.py)
 
-**Difficulty**  Easy **2** · Medium **1** · Hard **0**
+**Difficulty**  Easy **3** · Medium **1** · Hard **0**
 
-**Languages**  Python **3**
+**Languages**  Python **4**
 
 ## Solutions
 
 | # | Problem | Difficulty | Code | Last update (IST) |
 | ---: | --- | --- | --- | --- |
+| 1 | [Two Sum](./0001-two-sum/) | Easy | [Python](./0001-two-sum/0001-two-sum.py) | 27 Dec 2026 |
 | 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) | 19 Dec 2026 |
 | 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/) | Medium | [Python](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) | 13 Dec 2026 |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | Easy | [Python](./0020-valid-parentheses/0020-valid-parentheses.py) | 13 Dec 2026 |
@@ -61,9 +62,9 @@ The grid ends in the week of the latest solution change. Each square counts dist
 ## Array
 |  |
 | ------- |
-| [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/master/0001-two-sum) |
+| [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/main/0001-two-sum) |
 ## Hash Table
 |  |
 | ------- |
-| [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/master/0001-two-sum) |
+| [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/main/0001-two-sum) |
 <!---LeetCode Topics End-->
