@@ -24,7 +24,7 @@
 
 ## Browse by topic
 
-**9 topics** across **5 problems**. A problem can appear under several topics.
+**10 topics** across **6 problems**. A problem can appear under several topics.
 
 | Topic | Solved | Problems |
 | --- | ---: | --- |
@@ -37,6 +37,7 @@
 | **Stack** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **String** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **Two Pointers** | 1 | 🟡 [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/ "#19 · Medium") |
+| **Untagged** | 1 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 
 <details>
 <summary>How the streak and totals work</summary>
