@@ -59,6 +59,7 @@ The grid ends in the week of the latest solution change. Each square counts dist
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/rajchavan00/LeetCode/tree/main/0020-valid-parentheses) |
 ## Stack
 |  |
@@ -91,10 +92,15 @@ The grid ends in the week of the latest solution change. Each square counts dist
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/main/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 ## Math
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rajchavan00/LeetCode/tree/main/0002-add-two-numbers) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
 
 </details>
