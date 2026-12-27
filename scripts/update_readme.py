@@ -179,7 +179,7 @@ def card(rows, days, today):
         36,
         244,
         (
-            f"{quantity(len(days), 'active day')}   ·   Last activity {end:%d %b %Y}"
+            f"{quantity(len(days), 'active day')}   ·   Activity tracked in this repository"
             if days
             else "Add a solution to get started"
         ),
@@ -194,7 +194,7 @@ def card(rows, days, today):
             fill = "#172e41"
         x, y = 652 + i // 7 * 25, 61 + i % 7 * 22
         shape.append(
-            f'<rect x="{x}" y="{y}" width="18" height="17" rx="4" fill="{fill}"><title>{d} · {quantity(n, "problem")}</title></rect>'
+            f'<rect x="{x}" y="{y}" width="18" height="17" rx="4" fill="{fill}"><title>Activity · {quantity(n, "problem")}</title></rect>'
         )
     for i, name in [(0, "M"), (2, "W"), (4, "F"), (6, "S")]:
         label(626, 75 + i * 22, name, 14)
@@ -291,14 +291,13 @@ def render(rows, days, today, source=""):
         "",
         "## Solutions",
         "",
-        "| # | Problem | Difficulty | Code | Last update (IST) |",
-        "| ---: | --- | --- | --- | --- |",
+        "| # | Problem | Difficulty | Code |",
+        "| ---: | --- | --- | --- |",
     ]
     for n in sorted(rows):
         row = rows[n]
-        date = row["stamp"].strftime("%d %b %Y") if row["stamp"] else "—"
         lines.append(
-            f'| {n} | [{row["title"]}](./{quote(row["parent"])}/) | {row["level"]} | {links(row)} | {date} |'
+            f'| {n} | [{row["title"]}](./{quote(row["parent"])}/) | {row["level"]} | {links(row)} |'
         )
     lines += topic_table(groups, rows)
     lines += [
