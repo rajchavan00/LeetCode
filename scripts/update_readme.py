@@ -226,6 +226,11 @@ def topic_table(groups, rows):
     if not groups:
         return []
     tagged = set().union(*groups.values())
+    untagged = set(rows) - tagged
+    if untagged:
+        groups = defaultdict(set, groups)
+        groups["Untagged"] = untagged
+        tagged = set(rows)
     lines = [
         "",
         "## Browse by topic",
