@@ -61,6 +61,7 @@ The grid ends in the week of the latest solution change. Each square counts dist
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/main/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/rajchavan00/LeetCode/tree/main/0020-valid-parentheses) |
 ## Stack
 |  |
@@ -92,29 +93,26 @@ The grid ends in the week of the latest solution change. Each square counts dist
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/main/0003-longest-substring-without-repeating-characters) |
 | [0001-two-sum](https://github.com/rajchavan00/LeetCode/tree/main/0001-two-sum) |
 ## Math
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rajchavan00/LeetCode/tree/main/0002-add-two-numbers) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/rajchavan00/LeetCode/tree/main/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
 
 </details>
-## About this repository
 
-A structured collection of LeetCode solutions with short explanations, complexity analysis and topic-based navigation. The goal is to make each solution easy to review and reuse during interview preparation.
+## Practice by pattern
 
-## How to use it
+| Pattern | Exercise | What to track |
+| --- | --- | --- |
+| Hash table | [Two Sum](0001-two-sum/) | Which complement completes the pair? |
+| Stack | [Valid Parentheses](0020-valid-parentheses/) | Which bracket must close next? |
+| Sliding window | [Longest substring](0003-longest-substring-without-repeating-characters/#sliding-window) | When must the left boundary advance? |
 
-1. Start with the problem link in the Solutions table.
-2. Read the problem README for the approach, invariant, complexity and edge cases.
-3. Open the implementation and trace it against the worked example.
-4. Try the problem independently before comparing with the solution.
-
-## Solution standard
-
-Each solution should be correct, readable and focused. New entries should include the algorithm, why it works, time and space complexity, edge cases and a small example. The progress card and topic index are refreshed automatically by GitHub Actions.
-
-## Contributing
-
-Small improvements are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the expected format.
+[Contribute a solution](CONTRIBUTING.md) · [Report a correction](https://github.com/rajchavan00/LeetCode/issues/new/choose)
