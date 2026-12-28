@@ -1,15 +1,15 @@
 <!-- progress:start -->
 # Raj Chavan · LeetCode
 
-![6 problems solved, current streak 1 day, longest streak 1 day](assets/progress.svg)
+![7 problems solved, current streak 1 day, longest streak 1 day](assets/progress.svg)
 
 [All solutions](#solutions) · [Browse by topic](#browse-by-topic)
 
-**Latest solution** · [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/) · [Python](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py)
+**Latest solution** · [Group Anagrams](./0049-group-anagrams/) · [Python](./0049-group-anagrams/0049-group-anagrams.py)
 
-**Difficulty**  🟢 Easy **3** · 🟡 Medium **3** · 🔴 Hard **0**
+**Difficulty**  🟢 Easy **3** · 🟡 Medium **4** · 🔴 Hard **0**
 
-**Languages**  Python **6**
+**Languages**  Python **7**
 
 ## Solutions
 
@@ -20,11 +20,11 @@
 | 3 | [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/) | Medium | [Python](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) |
 | 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/) | Medium | [Python](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | Easy | [Python](./0020-valid-parentheses/0020-valid-parentheses.py) |
-| 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) |
+| 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) |\n| 49 | [Group Anagrams](./0049-group-anagrams/) | Medium | [Python](./0049-group-anagrams/0049-group-anagrams.py) |
 
 ## Browse by topic
 
-**10 topics** across **6 problems**. A problem can appear under several topics.
+**12 topics** across **7 problems**. A problem can appear under several topics.
 
 | Topic | Solved | Problems |
 | --- | ---: | --- |
@@ -32,7 +32,7 @@
 | **Hash Table** | 2 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") · 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 | **Recursion** | 2 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
 | **String** | 2 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") · 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
-| **Array** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
+| **Array** | 2 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") · 🟡 [Group Anagrams](./0049-group-anagrams/ "#49 · Medium") |\n| **Hash Table** | 3 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") · 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") · 🟡 [Group Anagrams](./0049-group-anagrams/ "#49 · Medium") |\n| **Sorting** | 1 | 🟡 [Group Anagrams](./0049-group-anagrams/ "#49 · Medium") |\n| **Array** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
 | **Bracket Sequences** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **Math** | 1 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") |
 | **Sliding Window** | 1 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
