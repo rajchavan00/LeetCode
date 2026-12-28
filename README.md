@@ -1,15 +1,15 @@
 <!-- progress:start -->
 # Raj Chavan · LeetCode
 
-![7 problems solved, current streak 2 days, longest streak 2 days](assets/progress.svg)
+![8 problems solved, current streak 2 days, longest streak 2 days](assets/progress.svg)
 
 [All solutions](#solutions) · [Browse by topic](#browse-by-topic)
 
-**Latest solution** · [Group Anagrams](./0049-group-anagrams/) · [Python](./0049-group-anagrams/0049-group-anagrams.py)
+**Latest solution** · [Longest Palindromic Substring](./0005-longest-palindromic-substring/) · [Python](./0005-longest-palindromic-substring/0005-longest-palindromic-substring.py)
 
-**Difficulty**  🟢 Easy **3** · 🟡 Medium **4** · 🔴 Hard **0**
+**Difficulty**  🟢 Easy **3** · 🟡 Medium **5** · 🔴 Hard **0**
 
-**Languages**  Python **7**
+**Languages**  Python **8**
 
 ## Solutions
 
@@ -18,6 +18,7 @@
 | 1 | [Two Sum](./0001-two-sum/) | Easy | [Python](./0001-two-sum/0001-two-sum.py) |
 | 2 | [Add Two Numbers](./0002-add-two-numbers/) | Medium | [Python](./0002-add-two-numbers/0002-add-two-numbers.py) |
 | 3 | [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/) | Medium | [Python](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) |
+| 5 | [Longest Palindromic Substring](./0005-longest-palindromic-substring/) | Medium | [Python](./0005-longest-palindromic-substring/0005-longest-palindromic-substring.py) |
 | 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/) | Medium | [Python](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | Easy | [Python](./0020-valid-parentheses/0020-valid-parentheses.py) |
 | 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) |
@@ -25,7 +26,7 @@
 
 ## Browse by topic
 
-**11 topics** across **7 problems**. A problem can appear under several topics.
+**11 topics** across **8 problems**. A problem can appear under several topics.
 
 | Topic | Solved | Problems |
 | --- | ---: | --- |
@@ -33,13 +34,13 @@
 | **Hash Table** | 2 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") · 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 | **Recursion** | 2 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
 | **String** | 2 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") · 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
+| **Untagged** | 2 | 🟡 [Longest Palindromic Substring](./0005-longest-palindromic-substring/ "#5 · Medium") · 🟡 [Group Anagrams](./0049-group-anagrams/ "#49 · Medium") |
 | **Array** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
 | **Bracket Sequences** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **Math** | 1 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") |
 | **Sliding Window** | 1 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 | **Stack** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **Two Pointers** | 1 | 🟡 [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/ "#19 · Medium") |
-| **Untagged** | 1 | 🟡 [Group Anagrams](./0049-group-anagrams/ "#49 · Medium") |
 
 <details>
 <summary>How the streak and totals work</summary>
