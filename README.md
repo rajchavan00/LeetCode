@@ -1,15 +1,15 @@
 <!-- progress:start -->
 # Raj Chavan · LeetCode
 
-![8 problems solved, current streak 2 days, longest streak 2 days](assets/progress.svg)
+![9 problems solved, current streak 2 days, longest streak 2 days](assets/progress.svg)
 
 [All solutions](#solutions) · [Browse by topic](#browse-by-topic)
 
-**Latest solution** · [Longest Palindromic Substring](./0005-longest-palindromic-substring/) · [Python](./0005-longest-palindromic-substring/0005-longest-palindromic-substring.py)
+**Latest solution** · [Generate Parentheses](./0022-generate-parentheses/) · [Python](./0022-generate-parentheses/0022-generate-parentheses.py)
 
-**Difficulty**  🟢 Easy **3** · 🟡 Medium **5** · 🔴 Hard **0**
+**Difficulty**  🟢 Easy **3** · 🟡 Medium **6** · 🔴 Hard **0**
 
-**Languages**  Python **8**
+**Languages**  Python **9**
 
 ## Solutions
 
@@ -22,19 +22,20 @@
 | 19 | [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/) | Medium | [Python](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py) |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | Easy | [Python](./0020-valid-parentheses/0020-valid-parentheses.py) |
 | 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | Easy | [Python](./0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.py) |
+| 22 | [Generate Parentheses](./0022-generate-parentheses/) | Medium | [Python](./0022-generate-parentheses/0022-generate-parentheses.py) |
 | 49 | [Group Anagrams](./0049-group-anagrams/) | Medium | [Python](./0049-group-anagrams/0049-group-anagrams.py) |
 
 ## Browse by topic
 
-**11 topics** across **8 problems**. A problem can appear under several topics.
+**11 topics** across **9 problems**. A problem can appear under several topics.
 
 | Topic | Solved | Problems |
 | --- | ---: | --- |
 | **Linked List** | 3 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟡 [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/ "#19 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
+| **Untagged** | 3 | 🟡 [Longest Palindromic Substring](./0005-longest-palindromic-substring/ "#5 · Medium") · 🟡 [Generate Parentheses](./0022-generate-parentheses/ "#22 · Medium") · 🟡 [Group Anagrams](./0049-group-anagrams/ "#49 · Medium") |
 | **Hash Table** | 2 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") · 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") |
 | **Recursion** | 2 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") · 🟢 [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/ "#21 · Easy") |
 | **String** | 2 | 🟡 [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/ "#3 · Medium") · 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
-| **Untagged** | 2 | 🟡 [Longest Palindromic Substring](./0005-longest-palindromic-substring/ "#5 · Medium") · 🟡 [Group Anagrams](./0049-group-anagrams/ "#49 · Medium") |
 | **Array** | 1 | 🟢 [Two Sum](./0001-two-sum/ "#1 · Easy") |
 | **Bracket Sequences** | 1 | 🟢 [Valid Parentheses](./0020-valid-parentheses/ "#20 · Easy") |
 | **Math** | 1 | 🟡 [Add Two Numbers](./0002-add-two-numbers/ "#2 · Medium") |
