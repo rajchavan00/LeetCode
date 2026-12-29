@@ -1,7 +1,7 @@
 <!-- progress:start -->
 # Raj Chavan · LeetCode
 
-![9 problems solved, current streak 2 days, longest streak 2 days](assets/progress.svg)
+![9 problems solved, current streak 0 days, longest streak 2 days](assets/progress.svg)
 
 [All solutions](#solutions) · [Browse by topic](#browse-by-topic)
 
