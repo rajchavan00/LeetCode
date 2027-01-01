@@ -120,3 +120,7 @@ The grid ends in the week of the latest solution change. Each square counts dist
 | Sliding window | [Longest substring](0003-longest-substring-without-repeating-characters/#sliding-window) | When must the left boundary advance? |
 
 [Contribute a solution](CONTRIBUTING.md) · [Report a correction](https://github.com/rajchavan00/LeetCode/issues/new/choose)
+
+## How I use this repo
+
+I use these Python solutions to practise recognising recurring patterns. The topic index makes it easy to revisit an old problem, compare approaches, and see whether I can explain the time and space costs without opening the solution first.
